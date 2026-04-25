@@ -1,0 +1,20 @@
+{
+    "name": "benef/email",
+    "description": "A simple service for an email sending",
+    "type": "library",
+    "require": {
+        "phpmailer/phpmailer": "^7.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Benef\\Email\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "THE JDN"
+        }
+    ],
+    "minimum-stability": "stable"
+}
